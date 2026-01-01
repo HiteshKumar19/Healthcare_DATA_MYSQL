@@ -1,1 +1,2 @@
 # Healthcare_DATA_MYSQL
+I worked on a healthcare data analysis project using MySQL, where I explored patient records, treatments, doctor activity, appointments, and hospital revenue. I wrote and optimized SQL queries to find commonly used treatments, patients with frequent visits, doctor-wise billing details, and monthly revenue trends, helping convert raw data into meaningful insights for better decision-making.
